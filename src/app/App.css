@@ -1,0 +1,14 @@
+#root {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 2rem;
+    text-align: center;
+}
+
+.App {
+    border-radius: 12px;
+    width: 412px;
+    height: 256px;
+    background: var(--color-bg-default);
+}
+
